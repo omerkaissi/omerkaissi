@@ -2,9 +2,11 @@
 
 I graduated from USC with a degree in Intelligence and Cyber Operations. I work on AI integrations, agent memory and identity security.
 
-I built [WHOOP for ChatGPT](https://github.com/omerkaissi/whoop-chatgpt) so I could ask how my sleep and recovery changed during marathon training.
+**[WHOOP for ChatGPT](https://github.com/omerkaissi/whoop-chatgpt)**
+I train for marathons and Ironman races, and I wanted a coach that knows my recovery, my runs and my race plan. This connects my WHOOP data to ChatGPT, read-only.
 
-In my [AI memory study](https://github.com/omerkaissi/Agent-Memory-Injection), I ran 580 trials to see whether an assistant could remember an old request without treating it as an order.
+**[Security Operations Lab](https://github.com/omerkaissi/security-operations-lab)**
+Someone signs in right after a string of password failures. Is it the owner? I worked through 15 of these using real, anonymized cloud identity logs. You can try the practice cases yourself.
 
-## How this was built
-<!-- Omer writes this in his own words before merging -->
+**[AI memory study](https://github.com/omerkaissi/Agent-Memory-Injection)**
+Can an AI assistant remember an old request without obeying it? I tested that across 580 trials, and you can replay the results offline.
