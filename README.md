@@ -2,6 +2,9 @@
 
 I graduated from USC with a degree in Intelligence and Cyber Operations. I work on AI integrations, agent memory and identity security.
 
+**[Prior Auth Desk](https://github.com/omerkaissi/prior-auth-desk)**
+After talking with The Neurology Group’s CEO and management team, I built an AWS prototype that checks MRI prior authorization paperwork. In one test, the model on Amazon Bedrock said a missing report was attached. A separate Python check caught the mistake and blocked approval.
+
 **[WHOOP for ChatGPT](https://github.com/omerkaissi/whoop-chatgpt)**
 I train for marathons and Ironman races, and I wanted a coach that knows my recovery, my runs and my race plan. This connects my WHOOP data to ChatGPT, read-only.
 
